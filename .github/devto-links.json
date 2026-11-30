@@ -73,5 +73,10 @@
   "title": "One Permission Policy for Every AI Agent Action: Allow, Hold or Block",
   "url": "https://dev.to/bugbountybeyond/one-permission-policy-for-every-ai-agent-action-allow-hold-or-block-4kjh",
   "published_at": "2026-11-28T15:49:56Z"
+ },
+ "ep16-malicious-model-file": {
+  "title": "Loading This AI Model File Stole My Secrets (Pickle Files Run Code)",
+  "url": "https://dev.to/bugbountybeyond/loading-this-ai-model-file-stole-my-secrets-pickle-files-run-code-5a83",
+  "published_at": "2026-11-30T16:03:39Z"
  }
 }
