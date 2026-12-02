@@ -83,5 +83,10 @@
   "title": "My AI Coding Assistant Installed a Package That Didn't Exist (Slopsquatting)",
   "url": "https://dev.to/bugbountybeyond/my-ai-coding-assistant-installed-a-package-that-didnt-exist-slopsquatting-fi6",
   "published_at": "2026-12-01T16:59:35Z"
+ },
+ "ep18-vector-db-poisoning": {
+  "title": "One Forum Post Poisoned My RAG Chatbot's Knowledge Base",
+  "url": "https://dev.to/bugbountybeyond/one-forum-post-poisoned-my-rag-chatbots-knowledge-base-4405",
+  "published_at": "2026-12-02T17:06:55Z"
  }
 }
